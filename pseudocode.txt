@@ -1,0 +1,10 @@
+Spouštěč pro hru:
+                AI si dle náhodného výběru zvolí kámen || nužky || papir
+                hráč si pomocí promptu vybere kámen || nužky || papir
+                spustí se kolo:
+                                - Vyhraje hráč nebo AI.
+                                - po 5 kolech se hra ukončí.
+                score 
+                KONEC
+
+                
